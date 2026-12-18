@@ -204,6 +204,19 @@ h1 {
   color: var(--accent);
 }
 
+.hero-role a,
+.hero-meta a,
+.about-copy a,
+.role-org a {
+  color: var(--accent-deep);
+  text-underline-offset: 3px;
+}
+
+.hero-role a,
+.hero-meta a {
+  color: var(--accent);
+}
+
 .hero-lead {
   max-width: 38rem;
   color: var(--hero-muted);

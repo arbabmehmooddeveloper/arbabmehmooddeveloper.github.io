@@ -16,7 +16,8 @@ Then open [http://localhost:5500](http://localhost:5500).
 
 ## Contents
 
-- Profile, competencies, and professional summary
+- Profile, competencies, and founder role at InfivioSolutions
+- Professional summary
 - Experience at Premiernx, Siber Koza, and The Sparks Foundation
 - Selected AI and enterprise projects
 - Skills, education, publication, and contact details
