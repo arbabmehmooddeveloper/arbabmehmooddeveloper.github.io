@@ -19,6 +19,7 @@ Then open [http://localhost:5500](http://localhost:5500).
 - Profile, competencies, and founder role at InfivioSolutions
 - Professional summary
 - Experience at Premiernx, Siber Koza, and The Sparks Foundation
-- Selected AI and enterprise projects
+- InfivioSolutions products: Dukoon Dost AI and FixWalay
+- Selected AI and enterprise delivery work
 - Skills, education, publication, and contact details
 - Downloadable CV

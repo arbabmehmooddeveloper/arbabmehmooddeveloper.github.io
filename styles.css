@@ -270,6 +270,7 @@ h1 {
 
 .stat-card,
 .project-card,
+.product-card,
 .skill-card,
 .edu-card,
 .competency-board,
@@ -340,7 +341,8 @@ h2 {
 .about-grid,
 .edu-grid,
 .skills-grid,
-.project-grid {
+.project-grid,
+.product-grid {
   display: grid;
   gap: 20px;
 }
@@ -358,6 +360,7 @@ h2 {
 .skill-card,
 .edu-card,
 .project-card,
+.product-card,
 .role,
 .contact-panel {
   padding: 28px;
@@ -366,6 +369,7 @@ h2 {
 .competency-board h3,
 .skill-card h3,
 .project-card h3,
+.product-card h3,
 .edu-card h3,
 .role h3 {
   font-size: 1.45rem;
@@ -434,8 +438,50 @@ h2 {
 }
 
 .project-grid,
+.product-grid,
 .skills-grid {
   grid-template-columns: repeat(2, 1fr);
+}
+
+.section-lead {
+  color: var(--muted);
+  font-size: 1.05rem;
+  margin: 16px 0 0;
+}
+
+.product-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.product-status {
+  margin: 0;
+  background: #f3eadb;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--accent-deep);
+  white-space: nowrap;
+}
+
+.product-card p {
+  color: var(--muted);
+}
+
+.product-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 18px;
+  margin-top: 22px;
+}
+
+.product-links a {
+  font-weight: 600;
+  color: var(--accent-deep);
 }
 
 .project-index {
@@ -517,6 +563,7 @@ h2 {
   .about-grid,
   .role,
   .project-grid,
+  .product-grid,
   .skills-grid,
   .edu-grid {
     grid-template-columns: 1fr;
